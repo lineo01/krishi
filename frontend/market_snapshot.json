@@ -1,0 +1,110 @@
+{
+  "market": "Kalimati wholesale market, Kathmandu, Nepal",
+  "source": "Ramro Patro",
+  "source_url": "https://www.ramropatro.com/vegetable",
+  "source_publisher": "Kalimati daily wholesale rates as displayed by Ramro Patro",
+  "captured_on": "2026-12-21",
+  "currency": "NPR",
+  "unit": "kg",
+  "refresh_policy": "Weekly snapshot; not a live feed",
+  "prices": [
+    {
+      "name": "Tomato, small (local)",
+      "name_ne": "गोलभेडा सानो (लोकल)",
+      "min": 20,
+      "max": 30,
+      "avg": 25
+    },
+    {
+      "name": "Potato, red (long)",
+      "name_ne": "आलु रातो (लाम्चो)",
+      "min": 40,
+      "max": 45,
+      "avg": 43
+    },
+    {
+      "name": "Potato, white",
+      "name_ne": "सेतो आलु",
+      "min": 30,
+      "max": 36,
+      "avg": 33
+    },
+    {
+      "name": "Carrot (local)",
+      "name_ne": "गाजर (लोकल)",
+      "min": 80,
+      "max": 100,
+      "avg": 90
+    },
+    {
+      "name": "Cabbage (local)",
+      "name_ne": "बन्दा (लोकल)",
+      "min": 15,
+      "max": 25,
+      "avg": 20
+    },
+    {
+      "name": "Cauliflower (local)",
+      "name_ne": "काउली (लोकल)",
+      "min": 55,
+      "max": 65,
+      "avg": 61
+    },
+    {
+      "name": "Radish, red",
+      "name_ne": "मूला रातो",
+      "min": 20,
+      "max": 30,
+      "avg": 25
+    },
+    {
+      "name": "Green peas",
+      "name_ne": "हरियो केराउ",
+      "min": 90,
+      "max": 100,
+      "avg": 95
+    },
+    {
+      "name": "French bean (local)",
+      "name_ne": "सिमी (लोकल)",
+      "min": 80,
+      "max": 90,
+      "avg": 85
+    },
+    {
+      "name": "Bitter gourd",
+      "name_ne": "करेला",
+      "min": 100,
+      "max": 120,
+      "avg": 110
+    },
+    {
+      "name": "Bottle gourd",
+      "name_ne": "लौका",
+      "min": 70,
+      "max": 80,
+      "avg": 75
+    },
+    {
+      "name": "Okra",
+      "name_ne": "भिण्डी",
+      "min": 80,
+      "max": 100,
+      "avg": 93
+    },
+    {
+      "name": "Spinach leaf",
+      "name_ne": "पालुङ्गो",
+      "min": 150,
+      "max": 200,
+      "avg": 175
+    },
+    {
+      "name": "Gundruk",
+      "name_ne": "गुन्द्रुक",
+      "min": 300,
+      "max": 350,
+      "avg": 325
+    }
+  ]
+}
